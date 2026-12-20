@@ -1,0 +1,4 @@
+# dsh-tool-arg-feedback bundle patch: inserts the host-side feedback listener.
+- insert:
+    - id: tool-arg-feedback
+      name: dsh-tool-arg-feedback
